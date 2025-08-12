@@ -29,10 +29,10 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-heading font-bold mb-6">
-              About <span className="text-primary">AUM Innovation</span> & Solution
+              About <span className="text-primary">Arc Urja Manthan</span> Solar Solution
             </h1>
             <p className="text-xl text-muted-foreground mb-8">
-              Empowering Homes & Businesses with Solar Energy in Uttar Pradesh
+              Harvesting Sun's Energy for Sustainable Tomorrow in Uttar Pradesh
             </p>
           </div>
         </div>
@@ -45,7 +45,7 @@ const About = () => {
             <div>
               <h2 className="text-3xl font-heading font-bold mb-6">Our Mission & Vision</h2>
               <p className="text-lg text-muted-foreground mb-6">
-                AUM Innovation and Solution is a leading solar products reseller and installation service provider 
+                Arc Urja Manthan Solar Solution is a leading solar products reseller and installation service provider 
                 based in Nainapur, Jalaun, Uttar Pradesh. We specialize in MNRE-approved solar modules, inverters, 
                 and complete rooftop solar solutions.
               </p>

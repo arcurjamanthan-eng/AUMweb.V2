@@ -52,8 +52,8 @@ const Navigation = () => {
               <span className="text-primary-foreground font-bold text-lg">A</span>
             </div>
             <div className="flex flex-col">
-              <span className="font-heading font-bold text-lg leading-none">AUM Innovation</span>
-              <span className="text-xs text-muted-foreground">Solar Solutions</span>
+              <span className="font-heading font-bold text-lg leading-none">Arc Urja Manthan</span>
+              <span className="text-xs text-muted-foreground">Solar Solution</span>
             </div>
           </Link>
 

@@ -81,8 +81,8 @@ const Index = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center text-white">
             <h1 className="text-5xl md:text-7xl font-heading font-bold mb-6 animate-fade-in">
-              Empowering Homes & Businesses with 
-              <span className="text-solar-yellow block mt-2">Solar Energy</span>
+              Harvesting Sun's Energy for
+              <span className="text-solar-yellow block mt-2">Sustainable Tomorrow</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto">
               MNRE-approved solar solutions in Jalaun & Mainpuri, UP. Get up to 40% government subsidy 
@@ -125,7 +125,7 @@ const Index = () => {
               Leading Solar Solutions Provider in <span className="text-primary">Uttar Pradesh</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-8 max-w-3xl mx-auto">
-              AUM Innovation and Solution specializes in MNRE-approved solar modules, inverters, and complete 
+              Arc Urja Manthan Solar Solution specializes in MNRE-approved solar modules, inverters, and complete 
               rooftop solar solutions. Based in Nainapur, Jalaun, we serve residential, commercial, and government 
               clients across Jalaun and Mainpuri districts with installation, after-sales service, and government 
               subsidy assistance.

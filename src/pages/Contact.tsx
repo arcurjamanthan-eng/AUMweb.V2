@@ -47,7 +47,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: "Office Address",
-      details: ["AUM Innovation and Solution", "Nainapur, Jalaun", "Uttar Pradesh - 285001"],
+      details: ["Arc Urja Manthan Solar Solution", "Nainapur, Jalaun", "Uttar Pradesh - 285001"],
       action: "Get Directions"
     },
     {
@@ -276,7 +276,7 @@ const Contact = () => {
           
           <div className="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl p-8 text-center">
             <MapPin className="h-16 w-16 text-primary mx-auto mb-4" />
-            <h3 className="text-xl font-heading font-semibold mb-2">AUM Innovation and Solution</h3>
+            <h3 className="text-xl font-heading font-semibold mb-2">Arc Urja Manthan Solar Solution</h3>
             <p className="text-muted-foreground mb-4">
               Nainapur, Jalaun, Uttar Pradesh - 285001
             </p>
