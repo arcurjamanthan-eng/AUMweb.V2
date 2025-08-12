@@ -2,12 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
+/* AUM Innovation & Solution Design System - Solar Energy Theme
+All colors MUST be HSL. Brand colors: Yellow #FFD700, Green #228B22
 */
 
 @layer base {
   :root {
+    /* Brand Colors */
+    --solar-yellow: 51 100% 50%;
+    --solar-green: 120 61% 34%;
+    --solar-yellow-light: 51 100% 70%;
+    --solar-green-light: 120 61% 50%;
+    --solar-yellow-dark: 51 100% 30%;
+    --solar-green-dark: 120 61% 20%;
+    
+    /* Background & Base */
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
 
@@ -17,24 +26,26 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Primary - Solar Green */
+    --primary: 120 61% 34%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Solar Yellow */
+    --secondary: 51 100% 50%;
+    --secondary-foreground: 222.2 84% 4.9%;
 
-    --muted: 210 40% 96.1%;
+    --muted: 120 20% 95%;
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 51 100% 95%;
+    --accent-foreground: 120 61% 34%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 120 20% 90%;
+    --input: 120 20% 90%;
+    --ring: 120 61% 34%;
 
     --radius: 0.5rem;
 
@@ -55,7 +66,24 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--solar-green)), hsl(var(--solar-green-light)));
+    --gradient-solar: linear-gradient(45deg, hsl(var(--solar-yellow)), hsl(var(--solar-yellow-light)));
+    --gradient-eco: linear-gradient(180deg, hsl(var(--solar-green-light) / 0.1), hsl(var(--solar-yellow) / 0.1));
+    
+    /* Shadows & Effects */
+    --shadow-solar: 0 10px 30px -10px hsl(var(--solar-green) / 0.3);
+    --shadow-glow: 0 0 40px hsl(var(--solar-yellow) / 0.4);
+    --shadow-card: 0 4px 20px hsl(var(--solar-green) / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
   .dark {
+    --solar-yellow: 51 100% 60%;
+    --solar-green: 120 61% 45%;
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
 
@@ -65,11 +93,11 @@ All colors MUST be HSL.
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 120 61% 45%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 51 100% 60%;
+    --secondary-foreground: 222.2 84% 4.9%;
 
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
@@ -82,7 +110,7 @@ All colors MUST be HSL.
 
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --ring: 120 61% 45%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -100,6 +128,71 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+@layer components {
+  /* Hero Section Styles */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .solar-gradient {
+    background: var(--gradient-solar);
+  }
+  
+  .eco-gradient {
+    background: var(--gradient-eco);
+  }
+  
+  /* Animation Classes */
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .shadow-solar {
+    box-shadow: var(--shadow-solar);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* Keyframes */
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px hsl(var(--solar-yellow) / 0.3);
+  }
+  to {
+    box-shadow: 0 0 30px hsl(var(--solar-yellow) / 0.6);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }

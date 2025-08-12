@@ -18,7 +18,21 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				heading: ['Poppins', 'sans-serif'],
+				sans: ['Open Sans', 'sans-serif'],
+			},
 			colors: {
+				'solar-yellow': {
+					DEFAULT: 'hsl(var(--solar-yellow))',
+					light: 'hsl(var(--solar-yellow-light))',
+					dark: 'hsl(var(--solar-yellow-dark))',
+				},
+				'solar-green': {
+					DEFAULT: 'hsl(var(--solar-green))',
+					light: 'hsl(var(--solar-green-light))',
+					dark: 'hsl(var(--solar-green-dark))',
+				},
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',
